@@ -9,3 +9,10 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 .DS_Store
+backup_json/
+backups/
+word-fragments-backup-*.json
+word-fragments-export-*.md
+kotoba-backup-*.json
+kotoba-export-*.md
+*.export.md
